@@ -1,0 +1,21 @@
+# virtual environment
+vehcs/
+venv/
+
+# environment variable
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# logs
+nohup.out
+*.log
+
+# vscode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
